@@ -974,10 +974,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@oxc-project/types", [\
-      ["npm:0.163.0", {\
-        "packageLocation": "./.yarn/cache/@oxc-project-types-npm-0.163.0-22e3abced2-3854c04063.zip/node_modules/@oxc-project/types/",\
+      ["npm:0.164.0", {\
+        "packageLocation": "./.yarn/cache/@oxc-project-types-npm-0.164.0-703be23994-40b2476dd2.zip/node_modules/@oxc-project/types/",\
         "packageDependencies": [\
-          ["@oxc-project/types", "npm:0.163.0"]\
+          ["@oxc-project/types", "npm:0.164.0"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -1023,146 +1023,146 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@rolldown/binding-android-arm-eabi", [\
-      ["npm:1.5.1", {\
-        "packageLocation": "./.yarn/unplugged/@rolldown-binding-android-arm-eabi-npm-1.5.1-47c5a6e988/node_modules/@rolldown/binding-android-arm-eabi/",\
+      ["npm:1.6.0", {\
+        "packageLocation": "./.yarn/unplugged/@rolldown-binding-android-arm-eabi-npm-1.6.0-5b190f55db/node_modules/@rolldown/binding-android-arm-eabi/",\
         "packageDependencies": [\
-          ["@rolldown/binding-android-arm-eabi", "npm:1.5.1"]\
+          ["@rolldown/binding-android-arm-eabi", "npm:1.6.0"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rolldown/binding-android-arm64", [\
-      ["npm:1.5.1", {\
-        "packageLocation": "./.yarn/unplugged/@rolldown-binding-android-arm64-npm-1.5.1-8b9de89bfc/node_modules/@rolldown/binding-android-arm64/",\
+      ["npm:1.6.0", {\
+        "packageLocation": "./.yarn/unplugged/@rolldown-binding-android-arm64-npm-1.6.0-893527d1a7/node_modules/@rolldown/binding-android-arm64/",\
         "packageDependencies": [\
-          ["@rolldown/binding-android-arm64", "npm:1.5.1"]\
+          ["@rolldown/binding-android-arm64", "npm:1.6.0"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rolldown/binding-darwin-arm64", [\
-      ["npm:1.5.1", {\
-        "packageLocation": "./.yarn/unplugged/@rolldown-binding-darwin-arm64-npm-1.5.1-f173dd7061/node_modules/@rolldown/binding-darwin-arm64/",\
+      ["npm:1.6.0", {\
+        "packageLocation": "./.yarn/unplugged/@rolldown-binding-darwin-arm64-npm-1.6.0-fc24844325/node_modules/@rolldown/binding-darwin-arm64/",\
         "packageDependencies": [\
-          ["@rolldown/binding-darwin-arm64", "npm:1.5.1"]\
+          ["@rolldown/binding-darwin-arm64", "npm:1.6.0"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rolldown/binding-darwin-x64", [\
-      ["npm:1.5.1", {\
-        "packageLocation": "./.yarn/unplugged/@rolldown-binding-darwin-x64-npm-1.5.1-787e190c02/node_modules/@rolldown/binding-darwin-x64/",\
+      ["npm:1.6.0", {\
+        "packageLocation": "./.yarn/unplugged/@rolldown-binding-darwin-x64-npm-1.6.0-3223d7d0ed/node_modules/@rolldown/binding-darwin-x64/",\
         "packageDependencies": [\
-          ["@rolldown/binding-darwin-x64", "npm:1.5.1"]\
+          ["@rolldown/binding-darwin-x64", "npm:1.6.0"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rolldown/binding-freebsd-x64", [\
-      ["npm:1.5.1", {\
-        "packageLocation": "./.yarn/unplugged/@rolldown-binding-freebsd-x64-npm-1.5.1-bcc10ae136/node_modules/@rolldown/binding-freebsd-x64/",\
+      ["npm:1.6.0", {\
+        "packageLocation": "./.yarn/unplugged/@rolldown-binding-freebsd-x64-npm-1.6.0-b2d9399a31/node_modules/@rolldown/binding-freebsd-x64/",\
         "packageDependencies": [\
-          ["@rolldown/binding-freebsd-x64", "npm:1.5.1"]\
+          ["@rolldown/binding-freebsd-x64", "npm:1.6.0"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rolldown/binding-linux-arm-gnueabihf", [\
-      ["npm:1.5.1", {\
-        "packageLocation": "./.yarn/unplugged/@rolldown-binding-linux-arm-gnueabihf-npm-1.5.1-a97d9496c9/node_modules/@rolldown/binding-linux-arm-gnueabihf/",\
+      ["npm:1.6.0", {\
+        "packageLocation": "./.yarn/unplugged/@rolldown-binding-linux-arm-gnueabihf-npm-1.6.0-1ee072c181/node_modules/@rolldown/binding-linux-arm-gnueabihf/",\
         "packageDependencies": [\
-          ["@rolldown/binding-linux-arm-gnueabihf", "npm:1.5.1"]\
+          ["@rolldown/binding-linux-arm-gnueabihf", "npm:1.6.0"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rolldown/binding-linux-arm64-gnu", [\
-      ["npm:1.5.1", {\
-        "packageLocation": "./.yarn/unplugged/@rolldown-binding-linux-arm64-gnu-npm-1.5.1-9b8169ab61/node_modules/@rolldown/binding-linux-arm64-gnu/",\
+      ["npm:1.6.0", {\
+        "packageLocation": "./.yarn/unplugged/@rolldown-binding-linux-arm64-gnu-npm-1.6.0-75875fba1b/node_modules/@rolldown/binding-linux-arm64-gnu/",\
         "packageDependencies": [\
-          ["@rolldown/binding-linux-arm64-gnu", "npm:1.5.1"]\
+          ["@rolldown/binding-linux-arm64-gnu", "npm:1.6.0"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rolldown/binding-linux-arm64-musl", [\
-      ["npm:1.5.1", {\
-        "packageLocation": "./.yarn/unplugged/@rolldown-binding-linux-arm64-musl-npm-1.5.1-e986563d96/node_modules/@rolldown/binding-linux-arm64-musl/",\
+      ["npm:1.6.0", {\
+        "packageLocation": "./.yarn/unplugged/@rolldown-binding-linux-arm64-musl-npm-1.6.0-fb1639acac/node_modules/@rolldown/binding-linux-arm64-musl/",\
         "packageDependencies": [\
-          ["@rolldown/binding-linux-arm64-musl", "npm:1.5.1"]\
+          ["@rolldown/binding-linux-arm64-musl", "npm:1.6.0"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rolldown/binding-linux-ppc64-gnu", [\
-      ["npm:1.5.1", {\
-        "packageLocation": "./.yarn/unplugged/@rolldown-binding-linux-ppc64-gnu-npm-1.5.1-0555cdcae5/node_modules/@rolldown/binding-linux-ppc64-gnu/",\
+      ["npm:1.6.0", {\
+        "packageLocation": "./.yarn/unplugged/@rolldown-binding-linux-ppc64-gnu-npm-1.6.0-d130d0e35e/node_modules/@rolldown/binding-linux-ppc64-gnu/",\
         "packageDependencies": [\
-          ["@rolldown/binding-linux-ppc64-gnu", "npm:1.5.1"]\
+          ["@rolldown/binding-linux-ppc64-gnu", "npm:1.6.0"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rolldown/binding-linux-s390x-gnu", [\
-      ["npm:1.5.1", {\
-        "packageLocation": "./.yarn/unplugged/@rolldown-binding-linux-s390x-gnu-npm-1.5.1-fd4e75a535/node_modules/@rolldown/binding-linux-s390x-gnu/",\
+      ["npm:1.6.0", {\
+        "packageLocation": "./.yarn/unplugged/@rolldown-binding-linux-s390x-gnu-npm-1.6.0-40c6c5f776/node_modules/@rolldown/binding-linux-s390x-gnu/",\
         "packageDependencies": [\
-          ["@rolldown/binding-linux-s390x-gnu", "npm:1.5.1"]\
+          ["@rolldown/binding-linux-s390x-gnu", "npm:1.6.0"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rolldown/binding-linux-x64-gnu", [\
-      ["npm:1.5.1", {\
-        "packageLocation": "./.yarn/unplugged/@rolldown-binding-linux-x64-gnu-npm-1.5.1-6e6bd9d3ec/node_modules/@rolldown/binding-linux-x64-gnu/",\
+      ["npm:1.6.0", {\
+        "packageLocation": "./.yarn/unplugged/@rolldown-binding-linux-x64-gnu-npm-1.6.0-b6ed23ed0d/node_modules/@rolldown/binding-linux-x64-gnu/",\
         "packageDependencies": [\
-          ["@rolldown/binding-linux-x64-gnu", "npm:1.5.1"]\
+          ["@rolldown/binding-linux-x64-gnu", "npm:1.6.0"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rolldown/binding-linux-x64-musl", [\
-      ["npm:1.5.1", {\
-        "packageLocation": "./.yarn/unplugged/@rolldown-binding-linux-x64-musl-npm-1.5.1-f11f027159/node_modules/@rolldown/binding-linux-x64-musl/",\
+      ["npm:1.6.0", {\
+        "packageLocation": "./.yarn/unplugged/@rolldown-binding-linux-x64-musl-npm-1.6.0-6bfe2e33cb/node_modules/@rolldown/binding-linux-x64-musl/",\
         "packageDependencies": [\
-          ["@rolldown/binding-linux-x64-musl", "npm:1.5.1"]\
+          ["@rolldown/binding-linux-x64-musl", "npm:1.6.0"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rolldown/binding-openharmony-arm64", [\
-      ["npm:1.5.1", {\
-        "packageLocation": "./.yarn/unplugged/@rolldown-binding-openharmony-arm64-npm-1.5.1-2ad36734cd/node_modules/@rolldown/binding-openharmony-arm64/",\
+      ["npm:1.6.0", {\
+        "packageLocation": "./.yarn/unplugged/@rolldown-binding-openharmony-arm64-npm-1.6.0-06de696875/node_modules/@rolldown/binding-openharmony-arm64/",\
         "packageDependencies": [\
-          ["@rolldown/binding-openharmony-arm64", "npm:1.5.1"]\
+          ["@rolldown/binding-openharmony-arm64", "npm:1.6.0"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rolldown/binding-wasm32-wasi", [\
-      ["npm:1.5.1", {\
-        "packageLocation": "./.yarn/unplugged/@rolldown-binding-wasm32-wasi-npm-1.5.1-3f9a751929/node_modules/@rolldown/binding-wasm32-wasi/",\
+      ["npm:1.6.0", {\
+        "packageLocation": "./.yarn/unplugged/@rolldown-binding-wasm32-wasi-npm-1.6.0-a7d5638453/node_modules/@rolldown/binding-wasm32-wasi/",\
         "packageDependencies": [\
-          ["@oxc-project/types", "npm:0.163.0"],\
-          ["@rolldown/binding-wasm32-wasi", "npm:1.5.1"]\
+          ["@oxc-project/types", "npm:0.164.0"],\
+          ["@rolldown/binding-wasm32-wasi", "npm:1.6.0"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rolldown/binding-win32-arm64-msvc", [\
-      ["npm:1.5.1", {\
-        "packageLocation": "./.yarn/unplugged/@rolldown-binding-win32-arm64-msvc-npm-1.5.1-c8057cc0fb/node_modules/@rolldown/binding-win32-arm64-msvc/",\
+      ["npm:1.6.0", {\
+        "packageLocation": "./.yarn/unplugged/@rolldown-binding-win32-arm64-msvc-npm-1.6.0-dd6fce9ee1/node_modules/@rolldown/binding-win32-arm64-msvc/",\
         "packageDependencies": [\
-          ["@rolldown/binding-win32-arm64-msvc", "npm:1.5.1"]\
+          ["@rolldown/binding-win32-arm64-msvc", "npm:1.6.0"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rolldown/binding-win32-x64-msvc", [\
-      ["npm:1.5.1", {\
-        "packageLocation": "./.yarn/unplugged/@rolldown-binding-win32-x64-msvc-npm-1.5.1-3a5578637a/node_modules/@rolldown/binding-win32-x64-msvc/",\
+      ["npm:1.6.0", {\
+        "packageLocation": "./.yarn/unplugged/@rolldown-binding-win32-x64-msvc-npm-1.6.0-ff01be55cd/node_modules/@rolldown/binding-win32-x64-msvc/",\
         "packageDependencies": [\
-          ["@rolldown/binding-win32-x64-msvc", "npm:1.5.1"]\
+          ["@rolldown/binding-win32-x64-msvc", "npm:1.6.0"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -2370,7 +2370,7 @@ const RAW_RUNTIME_STATE =
           ["@vitejs/plugin-react", "virtual:8074a3f2b3eb0d26cbeece8920ac5d0e5fb88dcbb7755d57a074a0e32493e15246bf37f8bce206a789384cbe59f6d3a8fb1c04c5819ccf505a39262c71028c75#npm:6.3.1"],\
           ["babel-plugin-react-compiler", null],\
           ["oxc-transform-react", null],\
-          ["vite", "virtual:8074a3f2b3eb0d26cbeece8920ac5d0e5fb88dcbb7755d57a074a0e32493e15246bf37f8bce206a789384cbe59f6d3a8fb1c04c5819ccf505a39262c71028c75#npm:8.4.5"]\
+          ["vite", "virtual:8074a3f2b3eb0d26cbeece8920ac5d0e5fb88dcbb7755d57a074a0e32493e15246bf37f8bce206a789384cbe59f6d3a8fb1c04c5819ccf505a39262c71028c75#npm:8.4.6"]\
         ],\
         "packagePeers": [\
           "@rolldown/plugin-babel",\
@@ -7284,7 +7284,7 @@ const RAW_RUNTIME_STATE =
           ["react-flip-move", "virtual:ef6f78a33c19ef12200bdad55f9d058878f4207e951b855c6e16a66172163199666cc87d81fc61bedfccb6bc32bc70bd5696ea059af607ecee18e30d6e752ac6#npm:3.0.5"],\
           ["react-images-upload-example", "workspace:packages/example"],\
           ["react-syntax-highlighter", "virtual:8074a3f2b3eb0d26cbeece8920ac5d0e5fb88dcbb7755d57a074a0e32493e15246bf37f8bce206a789384cbe59f6d3a8fb1c04c5819ccf505a39262c71028c75#npm:16.1.2"],\
-          ["vite", "virtual:8074a3f2b3eb0d26cbeece8920ac5d0e5fb88dcbb7755d57a074a0e32493e15246bf37f8bce206a789384cbe59f6d3a8fb1c04c5819ccf505a39262c71028c75#npm:8.4.5"]\
+          ["vite", "virtual:8074a3f2b3eb0d26cbeece8920ac5d0e5fb88dcbb7755d57a074a0e32493e15246bf37f8bce206a789384cbe59f6d3a8fb1c04c5819ccf505a39262c71028c75#npm:8.4.6"]\
         ],\
         "linkType": "SOFT"\
       }]\
@@ -7498,28 +7498,28 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["rolldown", [\
-      ["npm:1.5.1", {\
-        "packageLocation": "./.yarn/cache/rolldown-npm-1.5.1-c12ade93c9-25458e4342.zip/node_modules/rolldown/",\
+      ["npm:1.6.0", {\
+        "packageLocation": "./.yarn/cache/rolldown-npm-1.6.0-f25d482d28-ed0c558342.zip/node_modules/rolldown/",\
         "packageDependencies": [\
-          ["@oxc-project/types", "npm:0.163.0"],\
-          ["@rolldown/binding-android-arm-eabi", "npm:1.5.1"],\
-          ["@rolldown/binding-android-arm64", "npm:1.5.1"],\
-          ["@rolldown/binding-darwin-arm64", "npm:1.5.1"],\
-          ["@rolldown/binding-darwin-x64", "npm:1.5.1"],\
-          ["@rolldown/binding-freebsd-x64", "npm:1.5.1"],\
-          ["@rolldown/binding-linux-arm-gnueabihf", "npm:1.5.1"],\
-          ["@rolldown/binding-linux-arm64-gnu", "npm:1.5.1"],\
-          ["@rolldown/binding-linux-arm64-musl", "npm:1.5.1"],\
-          ["@rolldown/binding-linux-ppc64-gnu", "npm:1.5.1"],\
-          ["@rolldown/binding-linux-s390x-gnu", "npm:1.5.1"],\
-          ["@rolldown/binding-linux-x64-gnu", "npm:1.5.1"],\
-          ["@rolldown/binding-linux-x64-musl", "npm:1.5.1"],\
-          ["@rolldown/binding-openharmony-arm64", "npm:1.5.1"],\
-          ["@rolldown/binding-wasm32-wasi", "npm:1.5.1"],\
-          ["@rolldown/binding-win32-arm64-msvc", "npm:1.5.1"],\
-          ["@rolldown/binding-win32-x64-msvc", "npm:1.5.1"],\
+          ["@oxc-project/types", "npm:0.164.0"],\
+          ["@rolldown/binding-android-arm-eabi", "npm:1.6.0"],\
+          ["@rolldown/binding-android-arm64", "npm:1.6.0"],\
+          ["@rolldown/binding-darwin-arm64", "npm:1.6.0"],\
+          ["@rolldown/binding-darwin-x64", "npm:1.6.0"],\
+          ["@rolldown/binding-freebsd-x64", "npm:1.6.0"],\
+          ["@rolldown/binding-linux-arm-gnueabihf", "npm:1.6.0"],\
+          ["@rolldown/binding-linux-arm64-gnu", "npm:1.6.0"],\
+          ["@rolldown/binding-linux-arm64-musl", "npm:1.6.0"],\
+          ["@rolldown/binding-linux-ppc64-gnu", "npm:1.6.0"],\
+          ["@rolldown/binding-linux-s390x-gnu", "npm:1.6.0"],\
+          ["@rolldown/binding-linux-x64-gnu", "npm:1.6.0"],\
+          ["@rolldown/binding-linux-x64-musl", "npm:1.6.0"],\
+          ["@rolldown/binding-openharmony-arm64", "npm:1.6.0"],\
+          ["@rolldown/binding-wasm32-wasi", "npm:1.6.0"],\
+          ["@rolldown/binding-win32-arm64-msvc", "npm:1.6.0"],\
+          ["@rolldown/binding-win32-x64-msvc", "npm:1.6.0"],\
           ["@rolldown/pluginutils", "npm:1.0.1"],\
-          ["rolldown", "npm:1.5.1"]\
+          ["rolldown", "npm:1.6.0"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -8892,15 +8892,15 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["vite", [\
-      ["npm:8.4.5", {\
-        "packageLocation": "./.yarn/cache/vite-npm-8.4.5-da4b7c38fc-b6fb5992dc.zip/node_modules/vite/",\
+      ["npm:8.4.6", {\
+        "packageLocation": "./.yarn/cache/vite-npm-8.4.6-eaa8e2806f-4de71d24bc.zip/node_modules/vite/",\
         "packageDependencies": [\
-          ["vite", "npm:8.4.5"]\
+          ["vite", "npm:8.4.6"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:8074a3f2b3eb0d26cbeece8920ac5d0e5fb88dcbb7755d57a074a0e32493e15246bf37f8bce206a789384cbe59f6d3a8fb1c04c5819ccf505a39262c71028c75#npm:8.4.5", {\
-        "packageLocation": "./.yarn/__virtual__/vite-virtual-273c68b62c/0/cache/vite-npm-8.4.5-da4b7c38fc-b6fb5992dc.zip/node_modules/vite/",\
+      ["virtual:8074a3f2b3eb0d26cbeece8920ac5d0e5fb88dcbb7755d57a074a0e32493e15246bf37f8bce206a789384cbe59f6d3a8fb1c04c5819ccf505a39262c71028c75#npm:8.4.6", {\
+        "packageLocation": "./.yarn/__virtual__/vite-virtual-de16cde879/0/cache/vite-npm-8.4.6-eaa8e2806f-4de71d24bc.zip/node_modules/vite/",\
         "packageDependencies": [\
           ["@types/esbuild", null],\
           ["@types/jiti", null],\
@@ -8923,7 +8923,7 @@ const RAW_RUNTIME_STATE =
           ["napi-windows-process-start-time", "npm:0.1.0"],\
           ["picomatch", "npm:4.0.7"],\
           ["postcss", "npm:8.5.35"],\
-          ["rolldown", "npm:1.5.1"],\
+          ["rolldown", "npm:1.6.0"],\
           ["sass", null],\
           ["sass-embedded", null],\
           ["stylus", null],\
@@ -8931,7 +8931,7 @@ const RAW_RUNTIME_STATE =
           ["terser", null],\
           ["tinyglobby", "npm:0.2.17"],\
           ["tsx", null],\
-          ["vite", "virtual:8074a3f2b3eb0d26cbeece8920ac5d0e5fb88dcbb7755d57a074a0e32493e15246bf37f8bce206a789384cbe59f6d3a8fb1c04c5819ccf505a39262c71028c75#npm:8.4.5"],\
+          ["vite", "virtual:8074a3f2b3eb0d26cbeece8920ac5d0e5fb88dcbb7755d57a074a0e32493e15246bf37f8bce206a789384cbe59f6d3a8fb1c04c5819ccf505a39262c71028c75#npm:8.4.6"],\
           ["yaml", null]\
         ],\
         "packagePeers": [\
