@@ -1175,10 +1175,10 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["npm:1.1.1", {\
-        "packageLocation": "./.yarn/cache/@rolldown-pluginutils-npm-1.1.1-c09616829f-ee35ab757a.zip/node_modules/@rolldown/pluginutils/",\
+      ["npm:1.1.2", {\
+        "packageLocation": "./.yarn/cache/@rolldown-pluginutils-npm-1.1.2-c0e45619da-e8efec5602.zip/node_modules/@rolldown/pluginutils/",\
         "packageDependencies": [\
-          ["@rolldown/pluginutils", "npm:1.1.1"]\
+          ["@rolldown/pluginutils", "npm:1.1.2"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -2351,23 +2351,23 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@vitejs/plugin-react", [\
-      ["npm:6.3.1", {\
-        "packageLocation": "./.yarn/cache/@vitejs-plugin-react-npm-6.3.1-4c6e6920a9-1a73b6621e.zip/node_modules/@vitejs/plugin-react/",\
+      ["npm:6.4.0", {\
+        "packageLocation": "./.yarn/cache/@vitejs-plugin-react-npm-6.4.0-cf6cfff727-e43b8ca614.zip/node_modules/@vitejs/plugin-react/",\
         "packageDependencies": [\
-          ["@vitejs/plugin-react", "npm:6.3.1"]\
+          ["@vitejs/plugin-react", "npm:6.4.0"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:8074a3f2b3eb0d26cbeece8920ac5d0e5fb88dcbb7755d57a074a0e32493e15246bf37f8bce206a789384cbe59f6d3a8fb1c04c5819ccf505a39262c71028c75#npm:6.3.1", {\
-        "packageLocation": "./.yarn/__virtual__/@vitejs-plugin-react-virtual-978a941574/0/cache/@vitejs-plugin-react-npm-6.3.1-4c6e6920a9-1a73b6621e.zip/node_modules/@vitejs/plugin-react/",\
+      ["virtual:8074a3f2b3eb0d26cbeece8920ac5d0e5fb88dcbb7755d57a074a0e32493e15246bf37f8bce206a789384cbe59f6d3a8fb1c04c5819ccf505a39262c71028c75#npm:6.4.0", {\
+        "packageLocation": "./.yarn/__virtual__/@vitejs-plugin-react-virtual-9b72902823/0/cache/@vitejs-plugin-react-npm-6.4.0-cf6cfff727-e43b8ca614.zip/node_modules/@vitejs/plugin-react/",\
         "packageDependencies": [\
           ["@rolldown/plugin-babel", null],\
-          ["@rolldown/pluginutils", "npm:1.1.1"],\
+          ["@rolldown/pluginutils", "npm:1.1.2"],\
           ["@types/babel-plugin-react-compiler", null],\
           ["@types/oxc-transform-react", null],\
           ["@types/rolldown__plugin-babel", null],\
           ["@types/vite", null],\
-          ["@vitejs/plugin-react", "virtual:8074a3f2b3eb0d26cbeece8920ac5d0e5fb88dcbb7755d57a074a0e32493e15246bf37f8bce206a789384cbe59f6d3a8fb1c04c5819ccf505a39262c71028c75#npm:6.3.1"],\
+          ["@vitejs/plugin-react", "virtual:8074a3f2b3eb0d26cbeece8920ac5d0e5fb88dcbb7755d57a074a0e32493e15246bf37f8bce206a789384cbe59f6d3a8fb1c04c5819ccf505a39262c71028c75#npm:6.4.0"],\
           ["babel-plugin-react-compiler", null],\
           ["oxc-transform-react", null],\
           ["vite", "virtual:8074a3f2b3eb0d26cbeece8920ac5d0e5fb88dcbb7755d57a074a0e32493e15246bf37f8bce206a789384cbe59f6d3a8fb1c04c5819ccf505a39262c71028c75#npm:8.4.6"]\
@@ -7277,7 +7277,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./packages/example/",\
         "packageDependencies": [\
           ["@starlord25/react-images-upload", "virtual:8074a3f2b3eb0d26cbeece8920ac5d0e5fb88dcbb7755d57a074a0e32493e15246bf37f8bce206a789384cbe59f6d3a8fb1c04c5819ccf505a39262c71028c75#workspace:packages/component"],\
-          ["@vitejs/plugin-react", "virtual:8074a3f2b3eb0d26cbeece8920ac5d0e5fb88dcbb7755d57a074a0e32493e15246bf37f8bce206a789384cbe59f6d3a8fb1c04c5819ccf505a39262c71028c75#npm:6.3.1"],\
+          ["@vitejs/plugin-react", "virtual:8074a3f2b3eb0d26cbeece8920ac5d0e5fb88dcbb7755d57a074a0e32493e15246bf37f8bce206a789384cbe59f6d3a8fb1c04c5819ccf505a39262c71028c75#npm:6.4.0"],\
           ["gh-pages", "npm:6.3.0"],\
           ["react", "npm:19.3.1"],\
           ["react-dom", "virtual:ef6f78a33c19ef12200bdad55f9d058878f4207e951b855c6e16a66172163199666cc87d81fc61bedfccb6bc32bc70bd5696ea059af607ecee18e30d6e752ac6#npm:19.3.1"],\
